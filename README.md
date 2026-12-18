@@ -1,5 +1,7 @@
 # Swagger UI WebMCP
 
+[![CI](https://github.com/alliecatowo/openapi-web-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/openapi-web-mcp/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/alliecatowo/openapi-web-mcp)](https://github.com/alliecatowo/openapi-web-mcp/releases/latest) [![npm](https://img.shields.io/npm/v/swagger-ui-webmcp)](https://www.npmjs.com/package/swagger-ui-webmcp) [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 **[Docs](https://alliecatowo.github.io/openapi-web-mcp/)** · [Live demo](https://openapi-web-mcp.vercel.app) · [npm](https://www.npmjs.com/package/swagger-ui-webmcp)
 
 <p align="center">
