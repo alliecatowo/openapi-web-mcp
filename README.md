@@ -163,7 +163,7 @@ SwaggerUI({
 
 Install with `npm install swagger-ui-webmcp` (peers: `swagger-ui`, `react`).
 
-The plugin peers with `swagger-ui >=5.32.0 <5.34.0` (verified on 5.32.14 and 5.33.1, React 18) and is tested against 5.33.1.
+The plugin peers with `swagger-ui >=5.32.0 <5.35.0` and is tested against 5.34.1 with React 18.
 
 ### Registration
 
@@ -254,7 +254,7 @@ There are no consent keys and no legacy aliases; the old vocabulary named prompt
 ## Architecture
 
 ```
-apps/demo/            Waypoint demo page: Swagger UI 5.33.1 + the plugin, document switcher
+apps/demo/            Waypoint demo page: Swagger UI 5.34.1 + the plugin, document switcher
 packages/swagger-ui-webmcp/       ~2,100 lines
   openapi/            enumerate · local $ref resolution · schema compilation · sanitize · generation hash
   policy/             the hidden<read<write lattice; x-webmcp parsing; session locks; composition

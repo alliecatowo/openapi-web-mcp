@@ -17,7 +17,7 @@ sidebar: false
 npm install swagger-ui-webmcp
 ```
 
-Published on npm as [`swagger-ui-webmcp`](https://www.npmjs.com/package/swagger-ui-webmcp). Peers: `swagger-ui >=5.32.0 <5.34.0` and `react >=18 <20`. Add it as a Swagger UI plugin:
+Published on npm as [`swagger-ui-webmcp`](https://www.npmjs.com/package/swagger-ui-webmcp). Peers: `swagger-ui >=5.32.0 <5.35.0` and `react >=18 <20`. Add it as a Swagger UI plugin:
 
 ```ts
 import SwaggerUI from "swagger-ui";
